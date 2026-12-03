@@ -1,0 +1,100 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#172554">
+  <meta name="description" content="AI Kids Story Studio - Create magical children's cartoons">
+  <link rel="manifest" href="/manifest.webmanifest">
+  <title>AI Kids Story Studio</title>
+  <style>
+    :root{--navy:#172554;--blue:#2563eb;--ink:#172033;--muted:#667085;--line:#e7eaf2;--bg:#f5f7fc;--white:#fff;--gold:#fbbf24}
+    *{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font-family:system-ui,-apple-system,"Segoe UI",sans-serif}
+    button,input,select,textarea{font:inherit}button{cursor:pointer}
+    .top{background:var(--navy);color:white;padding:22px max(20px,calc((100% - 1120px)/2));display:flex;align-items:center;justify-content:space-between;gap:12px}
+    .brand{display:flex;align-items:center;gap:12px;font-weight:800;font-size:18px}.logo{width:42px;height:42px;border-radius:14px;background:#fff;color:var(--navy);display:grid;place-items:center;font-size:23px}
+    .top small{color:#cbd5e1}.wrap{max-width:1120px;margin:28px auto;padding:0 18px}
+    .hero{background:linear-gradient(120deg,#172554,#1d4ed8);color:white;border-radius:24px;padding:28px;display:grid;grid-template-columns:1.2fr .8fr;gap:20px;align-items:center;overflow:hidden}
+    .hero h1{font-size:clamp(27px,4vw,42px);line-height:1.2;margin:8px 0 12px}.hero p{color:#dbeafe;line-height:1.8;margin:0 0 20px}
+    .hero-art{font-size:clamp(90px,15vw,155px);text-align:center;filter:drop-shadow(0 15px 12px #081a4a66)}
+    .pill{display:inline-block;background:#ffffff20;border:1px solid #ffffff40;border-radius:99px;padding:6px 12px;font-size:12px}
+    .btn{border:0;border-radius:12px;padding:12px 18px;font-weight:750;background:var(--blue);color:white}.btn.light{background:white;color:var(--navy)}.btn.secondary{background:#eaf0ff;color:#1d4ed8}
+    .section-head{display:flex;align-items:end;justify-content:space-between;margin:28px 0 14px;gap:10px}.section-head h2{font-size:21px;margin:0}.muted{color:var(--muted);font-size:13px}
+    .cards{display:grid;grid-template-columns:repeat(4,1fr);gap:14px}.card{background:white;border:1px solid var(--line);border-radius:18px;padding:17px;box-shadow:0 5px 18px #14244a08}
+    .card .ico{font-size:28px}.card h3{font-size:15px;margin:10px 0 5px}.card p{font-size:12px;color:var(--muted);margin:0;line-height:1.6}
+    .panel{background:white;border:1px solid var(--line);border-radius:20px;padding:22px;box-shadow:0 5px 18px #14244a08}
+    .formgrid{display:grid;grid-template-columns:1fr 1fr;gap:16px}.field{display:flex;flex-direction:column;gap:7px}.field.full{grid-column:1/-1}label{font-size:13px;font-weight:750}
+    input,select,textarea{width:100%;border:1px solid #dce1eb;border-radius:11px;padding:12px;background:white;color:var(--ink);outline:none}
+    textarea{min-height:105px;resize:vertical;line-height:1.7}input:focus,select:focus,textarea:focus{border-color:#5b8cff;box-shadow:0 0 0 3px #2563eb16}
+    .actions{display:flex;gap:10px;flex-wrap:wrap;margin-top:18px}.status{display:none;margin-top:15px;padding:13px;border-radius:12px;background:#eff6ff;color:#1e40af;font-size:13px;line-height:1.7}
+    .foot{text-align:center;color:var(--muted);font-size:12px;padding:30px 10px}
+    .tag{font-size:11px;background:#ecfdf3;color:#067647;padding:5px 9px;border-radius:99px}
+    @media(max-width:760px){.hero{grid-template-columns:1fr}.hero-art{order:-1;font-size:90px}.cards{grid-template-columns:repeat(2,1fr)}.formgrid{grid-template-columns:1fr}.field.full{grid-column:auto}.top{padding:16px 18px}}
+    @media(max-width:420px){.cards{grid-template-columns:1fr 1fr}.card{padding:13px}.wrap{margin:18px auto}}
+  </style>
+</head>
+<body>
+<header class="top">
+  <div class="brand"><div class="logo">🎬</div><div>AI Kids Story Studio<br><small>استوديو قصص الأطفال الذكي</small></div></div>
+  <span class="tag">نسخة تجريبية أولية</span>
+</header>
+<main class="wrap">
+  <section class="hero">
+    <div>
+      <span class="pill">✨ حوّل الخيال إلى مغامرة كرتونية</span>
+      <h1>اصنع قصص أطفالك<br>بضغطة واحدة!</h1>
+      <p>اكتب فكرة بسيطة، واختر اللغة وأسلوب الرسوم، وجهّز مشروعك لإنتاج قصة كرتونية ممتعة.</p>
+      <button class="btn light" onclick="document.querySelector('#creator').scrollIntoView({behavior:'smooth'})">ابدأ إنشاء قصة ↓</button>
+    </div>
+    <div class="hero-art" aria-label="شخصيات كرتونية">🐱 🐰 🐻</div>
+  </section>
+
+  <div class="section-head"><div><h2>ماذا يمكنك أن تصنع؟</h2><div class="muted">أدوات الاستوديو الرئيسية</div></div></div>
+  <section class="cards">
+    <article class="card"><div class="ico">📖</div><h3>كاتب القصص</h3><p>تحويل الفكرة إلى قصة ومشاهد وحوار.</p></article>
+    <article class="card"><div class="ico">🎨</div><h3>مصمم المشاهد</h3><p>وصف بصري موحّد للشخصيات والخلفيات.</p></article>
+    <article class="card"><div class="ico">🎙️</div><h3>الأصوات واللغات</h3><p>إعداد التعليق الصوتي بلغات متعددة.</p></article>
+    <article class="card"><div class="ico">🎞️</div><h3>مجمّع الفيديو</h3><p>تجميع المشاهد والصوت في ملف فيديو.</p></article>
+  </section>
+
+  <div class="section-head" id="creator"><div><h2>إنشاء مشروع جديد</h2><div class="muted">املأ الإعدادات ليتم تجهيز طلب الإنتاج</div></div><span class="tag">الخطوة 1 من 4</span></div>
+  <section class="panel">
+    <form id="storyForm">
+      <div class="formgrid">
+        <div class="field full"><label for="idea">فكرة القصة</label><textarea id="idea" required placeholder="مثال: قط صغير شجاع يبحث عن نجمة ضائعة في الغابة..."></textarea></div>
+        <div class="field"><label for="language">لغة القصة</label><select id="language"><option value="العربية">العربية</option><option value="English">English</option><option value="Français">Français</option><option value="Español">Español</option><option value="كل اللغات / All languages">كل اللغات / All languages</option></select></div>
+        <div class="field"><label for="style">أسلوب الرسوم</label><select id="style"><option>3D كرتوني سينمائي</option><option>2D كرتوني ملون</option><option>كتاب قصص مصور</option><option>أنمي لطيف للأطفال</option></select></div>
+        <div class="field"><label for="duration">مدة الفيديو</label><select id="duration"><option value="30 ثانية">30 ثانية</option><option value="60 ثانية" selected>60 ثانية</option><option value="90 ثانية">90 ثانية</option><option value="3 دقائق">3 دقائق</option><option value="5 دقائق">5 دقائق</option></select></div>
+        <div class="field"><label for="ratio">مقاس الفيديو</label><select id="ratio"><option value="9:16 عمودي">9:16 عمودي - Shorts / Reels</option><option value="16:9 أفقي">16:9 أفقي - YouTube</option><option value="1:1 مربع">1:1 مربع</option></select></div>
+        <div class="field"><label for="age">الفئة العمرية</label><select id="age"><option>3–5 سنوات</option><option selected>6–8 سنوات</option><option>9–12 سنة</option></select></div>
+        <div class="field"><label for="mood">طابع القصة</label><select id="mood"><option>مضحكة ومليئة بالمواقف</option><option>مغامرة وخيال</option><option>تعليمية ومفيدة</option><option>صداقة وتعاون</option><option>مزيج من الكوميديا والمغامرة</option></select></div>
+      </div>
+      <div class="actions"><button class="btn" type="submit">✨ تجهيز مشروع القصة</button><button class="btn secondary" type="button" id="sample">جرّب فكرة جاهزة</button></div>
+      <div class="status" id="status" role="status"></div>
+    </form>
+  </section>
+  <div class="section-head"><div><h2>خطة الإنتاج</h2><div class="muted">سيتم تفعيل هذه المراحل عند ربط محركات الذكاء الاصطناعي</div></div></div>
+  <section class="cards">
+    <article class="card"><div class="ico">1️⃣</div><h3>كتابة السيناريو</h3><p>قصة، حوار، وتقسيم تلقائي للمشاهد.</p></article>
+    <article class="card"><div class="ico">2️⃣</div><h3>إنشاء الصور</h3><p>شخصيات وخلفيات متناسقة بصرياً.</p></article>
+    <article class="card"><div class="ico">3️⃣</div><h3>الصوت والتحريك</h3><p>تعليق صوتي ومؤثرات وحركة.</p></article>
+    <article class="card"><div class="ico">4️⃣</div><h3>تصدير MP4</h3><p>فيديو نهائي جاهز للمراجعة والنشر.</p></article>
+  </section>
+  <footer class="foot">AI Kids Story Studio · Prototype v0.1 · لم يتم تفعيل توليد الفيديو الحقيقي في هذه النسخة بعد.</footer>
+</main>
+<script>
+  const form=document.getElementById('storyForm'), statusBox=document.getElementById('status');
+  document.getElementById('sample').addEventListener('click',()=>{document.getElementById('idea').value='قطة برتقالية صغيرة تحاول أن تصبح تنيناً، لكنها تكتشف أن مساعدة أصدقائها هي أعظم قوة لديها.';});
+  form.addEventListener('submit',e=>{
+    e.preventDefault();
+    const data={idea:document.getElementById('idea').value,language:document.getElementById('language').value,style:document.getElementById('style').value,duration:document.getElementById('duration').value,ratio:document.getElementById('ratio').value,age:document.getElementById('age').value,mood:document.getElementById('mood').value};
+    const prompt=`أنشئ قصة أطفال أصلية وآمنة وممتعة. الفكرة: ${data.idea}. اللغة: ${data.language}. الأسلوب: ${data.style}. المدة: ${data.duration}. المقاس: ${data.ratio}. العمر: ${data.age}. الطابع: ${data.mood}. قسّمها إلى مشاهد مع وصف بصري وحوار وتعليق صوتي.`;
+    statusBox.style.display='block';
+    statusBox.innerHTML='<strong>تم تجهيز إعدادات مشروعك بنجاح!</strong><br>هذه نسخة واجهة أولية؛ لم يتم إرسال الطلب إلى محرك توليد خارجي بعد. يمكنك نسخ ملخص الطلب التالي لاستخدامه في مرحلة ربط الذكاء الاصطناعي:<br><br><button class="btn secondary" id="copyPrompt" type="button">نسخ طلب القصة</button>';
+    document.getElementById('copyPrompt').addEventListener('click',async()=>{try{await navigator.clipboard.writeText(prompt);document.getElementById('copyPrompt').textContent='تم النسخ ✓';}catch(err){document.getElementById('copyPrompt').textContent='تعذر النسخ';}});
+    statusBox.scrollIntoView({behavior:'smooth',block:'nearest'});
+  });
+  if('serviceWorker' in navigator && location.protocol.startsWith('http')) window.addEventListener('load',()=>navigator.serviceWorker.register('/sw.js').catch(()=>{}));
+</script>
+</body>
+</html>

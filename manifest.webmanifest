@@ -1,0 +1,12 @@
+{
+  "name": "AI Kids Story Studio",
+  "short_name": "Kids Studio",
+  "description": "Create magical children's cartoon stories",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#f5f7fc",
+  "theme_color": "#172554",
+  "lang": "ar",
+  "dir": "rtl",
+  "icons": []
+}
